@@ -10,7 +10,7 @@ const FavoriteList = () => {
   ]);
 
   // Function to safely toggle the like status
-  const toggleLike = (indexToToggle) => {
+  const toggleLike = (indexToToggle: number) => {
     const updatedProducts = products.map((product, index) => {
       if (index === indexToToggle) {
         return { ...product, like: !product.like }; // Toggle matching item
